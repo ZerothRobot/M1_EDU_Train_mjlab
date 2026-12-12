@@ -23,6 +23,15 @@ Train the M1_EDU biped to walk in mjlab.
 
 Tested on Ubuntu 22.04 x86-64. Requires glibc 2.34 or newer, Git, and [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
+Clone the `main` branch from GitHub and enter the project directory.
+
+```bash
+git clone --branch main --single-branch https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
+cd M1_EDU_Train_mjlab
+```
+
+If you already cloned the repository, run `git pull --ff-only origin main` from the project directory to update it.
+
 From the project directory, install Python 3.12 and the dependencies, then check the configuration. `uv sync` installs the PyTorch wheel built for CUDA 12.8. It does not install the NVIDIA driver. Install a driver that supports CUDA 12.8 before GPU training. A CPU-only playback install still downloads that CUDA wheel.
 
 ```bash

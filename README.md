@@ -23,6 +23,15 @@
 
 已在 Ubuntu 22.04 x86-64 上验证。需要 glibc 2.34 或更新版本，以及 Git 和 [uv](https://docs.astral.sh/uv/getting-started/installation/)。
 
+克隆 GitHub 仓库的 `main` 分支并进入项目目录。
+
+```bash
+git clone --branch main --single-branch https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
+cd M1_EDU_Train_mjlab
+```
+
+如果已经克隆过，在项目目录执行 `git pull --ff-only origin main` 即可更新。
+
 在项目目录安装 Python 3.12 和依赖，然后检查配置。`uv sync` 会安装带 CUDA 12.8 的 PyTorch 轮子，不会安装 NVIDIA 驱动。GPU 训练前请先在本机安装支持 CUDA 12.8 的 NVIDIA 驱动。
 
 ```bash

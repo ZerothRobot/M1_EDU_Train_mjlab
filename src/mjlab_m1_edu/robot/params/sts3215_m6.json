@@ -1,0 +1,23 @@
+{
+  "kt": 2.0734037012433135,
+  "error_gain_ratio": 1.2962590336538482,
+  "R": 4.578509029571176,
+  "armature": 0.02304792894682831,
+  "q_offset": -0.0029420520465368583,
+  "max_velocity": 5.996367963640151,
+  "command_delay": 0.1595936763763684,
+  "backlash": 0.024434609527920613,
+  "friction_base": 0.1540897458394133,
+  "friction_stribeck": 0.00860441424429926,
+  "load_friction_motor": 0.060817264366583364,
+  "load_friction_external": 0.060817264366583364,
+  "load_friction_motor_stribeck": 0.14872992401848648,
+  "load_friction_external_stribeck": 0.14872992401848648,
+  "load_friction_motor_quad": 0.0,
+  "load_friction_external_quad": 0.0,
+  "dtheta_stribeck": 0.24136435162953906,
+  "alpha": 2.226318394099851,
+  "friction_viscous": 0.031102131428906367,
+  "model": "m6",
+  "actuator": "sts3215"
+}

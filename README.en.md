@@ -34,12 +34,6 @@ uv run m1-edu-check --config-only
 
 GPU training can start when `nvidia-smi` lists the GPU and the CUDA version in the corner is 12.8 or newer. If the driver is not installed, this command fails; install the driver before training.
 
-## Joint Actuators
-
-Training reads joint parameters from the [standard STS3215 M6 JSON](src/mjlab_m1_edu/robot/params/sts3215_m6.json) and uses the [Python BAM actuator](src/mjlab_m1_edu/actuator/friction_dr_bam.py). Both come from the standard configuration in the earlier training project. The private M1_EDU actuator wheel and its identified parameters are not used.
-
-This repository does not include pretrained weights. Checkpoints created with the old actuator wheel cannot be replayed or resumed in this version.
-
 ## Policy Replay
 
 After creating a new checkpoint with the training commands below, replay the latest JSON-model checkpoint in a browser or desktop window.

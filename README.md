@@ -34,12 +34,6 @@ uv run m1-edu-check --config-only
 
 `nvidia-smi` 能列出 GPU，且右上角 CUDA 版本不低于 12.8，即可开始 GPU 训练。驱动未安装时此命令不可用，需要先安装驱动再训练。
 
-## 关节执行器
-
-训练从 [标准 STS3215 M6 JSON](src/mjlab_m1_edu/robot/params/sts3215_m6.json) 读取关节参数，使用 [Python BAM 执行器](src/mjlab_m1_edu/actuator/friction_dr_bam.py)，无需安装 M1_EDU 私有执行器 wheel。参数与执行器源代码来自原训练工程的标准版本，不是旧 wheel 内的辨识参数。
-
-本仓库不附带预训练权重。使用旧执行器 wheel 生成的检查点不能在当前版本直接回放或续训。
-
 ## 回放策略
 
 使用下节命令生成一个新检查点后，在浏览器或本机桌面窗口回放最新的 JSON 模型检查点。

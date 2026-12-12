@@ -26,7 +26,7 @@ Tested on Ubuntu 22.04 x86-64. Requires glibc 2.34 or newer, Git, and [uv](https
 Clone the `main` branch from GitHub and enter the project directory.
 
 ```bash
-git clone --branch main --single-branch https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
+git clone https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
 cd M1_EDU_Train_mjlab
 ```
 

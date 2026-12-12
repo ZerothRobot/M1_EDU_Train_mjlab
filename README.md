@@ -26,7 +26,7 @@
 克隆 GitHub 仓库的 `main` 分支并进入项目目录。
 
 ```bash
-git clone --branch main --single-branch https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
+git clone https://github.com/ZerothRobot/M1_EDU_Train_mjlab.git
 cd M1_EDU_Train_mjlab
 ```
 
